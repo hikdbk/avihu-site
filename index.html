@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>האימפריה של ארי (אביהו) פנצ'רויז</title>
+    <style>
+        :root { --navy: #1a2c5b; --gold: #d4af37; --white: #ffffff; --bg: #f4f7f6; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background: var(--bg); color: #333; line-height: 1.6; scroll-behavior: smooth; }
+        
+        /* ניווט */
+        nav { background: var(--navy); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.2); }
+        .logo { color: var(--gold); font-size: 1.8rem; font-weight: bold; text-decoration: none; }
+        nav ul { list-style: none; display: flex; gap: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: 500; transition: 0.3s; }
+        nav ul li a:hover { color: var(--gold); }
+
+        /* גיבור (Hero) */
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('e6cc037e-7c66-4a0b-ad2c-ed4312101ad3.jpg');
+            background-size: cover; background-position: center; height: 80vh; 
+            display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; padding: 0 20px;
+        }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; color: var(--gold); }
+        
+        /* נגן מוזיקה */
+        .audio-box { background: rgba(255,255,255,0.1); padding: 20px; border-radius: 50px; backdrop-filter: blur(5px); border: 1px solid var(--gold); margin-top: 20px; }
+        .audio-box p { margin: 0 0 10px 0; font-weight: bold; color: var(--gold); }
+
+        /* סקשנים */
+        section { padding: 80px 10%; }
+        h2 { text-align: center; font-size: 2.5rem; color: var(--navy); margin-bottom: 50px; }
+
+        /* כרטיסי סיפורים ושירותים */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: 0.4s; }
+        .card:hover { transform: translateY(-10px); }
+        .card img { width: 100%; height: 250px; object-fit: cover; }
+        .card-content { padding: 25px; }
+        .card-content h3 { color: var(--navy); margin-top: 0; }
+
+        /* מפות */
+        .map-section { background: #eee; }
+        .map-container { height: 400px; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+
+        /* כפתור וואטסאפ צף */
+        .whatsapp { position: fixed; bottom: 30px; left: 30px; background: #25d366; color: white; width: 65px; height: 65px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 35px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); z-index: 1000; text-decoration: none; }
+
+        footer { background: var(--navy); color: white; text-align: center; padding: 30px; }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/972500000000" class="whatsapp" target="_blank">💬</a>
+
+    <nav>
+        <a href="#" class="logo">AVIHU EMPIRE</a>
+        <ul>
+            <li><a href="#about">הסיפור</a></li>
+            <li><a href="#services">שירותים</a></li>
+            <li><a href="#maps">מיקומים</a></li>
+            <li><a href="#contact">קשר</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>ארי (אביהו) פנצ'רויז</h1>
+        <p>מציל חיים, מחלץ בדרכים ומומחה למגע של זהב</p>
+        <div class="audio-box">
+            <p>🎧 נגן את ההמנון הרשמי</p>
+            <audio controls>
+                <source src="Abihu_Anthem.mp3" type="audio/mpeg">
+                הדפדפן שלך לא תומך בנגן.
+            </audio>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>סיפורי הגבורה של ארי</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="c8b92253-1d63-4159-bcf8-bf469e76399e.jpg" alt="הצלה">
+                <div class="card-content">
+                    <h3>המלאך בכתום</h3>
+                    <p>כשכולם בורחים מהסכנה, ארי רץ פנימה. בסיפור המפורסם של "החייאת הזהב", ארי הצליח להחזיר דופק לאישה בת 94 בעזרת שילוב של תושייה וסקסופון שנוגן ברקע. תעודת ההוקרה שבידיו היא רק סמל ללב הענק שלו.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="IMG_3707.jpeg" alt="עיסוי">
+                <div class="card-content">
+                    <h3>ידי הפלדה והמשי</h3>
+                    <p>גברים מכל רחבי הארץ מגיעים למתחם של ארי. הסיפור מספר על מנכ"ל שהגיע עם גב תפוס ולא יכול היה ללכת – אחרי 40 דקות של Full Body אצל ארי, הוא יצא בריצה למרתון. הסוד? "זה הכל בנשמה", אומר ארי.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="IMG_4176.jpeg" alt="חילוץ">
+                <div class="card-content">
+                    <h3>לילה בכביש 6</h3>
+                    <p>סופת גשמים, פנצ'ר כפול, ומשפחה אובדת עצות. ארי הגיע עם ה-GMC הלבן כמו ספינת הצלה. תוך 4 דקות הגלגלים הוחלפו, והוא עוד הספיק להכין להם קפה חם על מכסה המנוע. זה לא רק פנצ'ר, זה חילוץ מהלב.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" style="background: white;">
+        <h2>המעבדה והמרכז</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="IMG_4956.jpeg" alt="החנות">
+                <div class="card-content">
+                    <h3>מרכז הלוגיסטיקה</h3>
+                    <p>כאן נמצא כל הציוד המתקדם בעולם. ממכשירי החייאה ועד הכלים הכי מדויקים לתיקון גלגלים. המקום מסודר כמו חדר ניתוח כי אצל ארי – אין מקום לטעויות.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="IMG_2262.jpg" alt="אביהו בשטח">
+                <div class="card-content">
+                    <h3>תמיד בתנועה</h3>
+                    <p>בין אם זה ביישובים מרוחקים או במרכז העיר, ארי תמיד שם. הוא משגיח על כולם מלמעלה, מוודא שכל פנצ'ר יטופל וכל אדם יקבל חיוך.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="maps" class="map-section">
+        <h2>מפת הפעילות של האימפריה</h2>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d433055.8091157147!2d34.613915!3d31.894756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151d4ca6193b7635%3A0x11c7c29245559079!2z16nXoNeo16Q!5e0!3m2!1siw!2sil!4v1700000000000!5m2!1siw!2sil" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 ארי (אביהו) פנצ'רויז - האיש, האגדה והסקסופון</p>
+    </footer>
+
+</body>
+</html>
